@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Penamunai Cards & Achagam | Since 1952</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#000;color:white;overflow-x:hidden;}
+body::before{
+    content:"";position:fixed;width:100%;height:100%;
+    background:radial-gradient(circle,rgba(255,215,0,0.12) 1px,transparent 1px);
+    background-size:40px 40px;animation:moveBg 25s linear infinite;z-index:-1;
+}
+@keyframes moveBg{0%{background-position:0 0;}100%{background-position:200px 200px;}}
+
+header{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#1a1a1a,#000);}
+.logo{font-size:48px;font-weight:700;background:linear-gradient(90deg,#FFD700,#fff5b7,#FFD700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.badge{margin-top:20px;display:inline-block;padding:10px 30px;background:linear-gradient(45deg,#FFD700,#fff5b7);color:black;border-radius:30px;font-weight:bold;box-shadow:0 0 20px gold;}
+
+nav{text-align:center;padding:20px;background:#111;position:sticky;top:0;}
+nav a{color:gold;margin:0 20px;text-decoration:none;font-weight:500;}
+
+section{padding:80px 20px;text-align:center;}
+h2{font-size:34px;margin-bottom:40px;background:linear-gradient(90deg,#FFD700,#fff5b7,#FFD700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+
+.services{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;}
+.card{background:rgba(255,215,0,0.05);border:1px solid rgba(255,215,0,0.4);width:260px;padding:25px;border-radius:15px;transition:0.4s;}
+.card:hover{transform:scale(1.1);box-shadow:0 0 25px gold;}
+.card h3{color:gold;margin-bottom:15px;}
+
+#instagram .btn{margin-top:20px;}
+
+.contact{background:#111;}
+.contact a{color:gold;text-decoration:none;font-weight:bold;}
+
+.btn{margin-top:25px;padding:15px 30px;border:none;background:linear-gradient(45deg,#FFD700,#fff5b7);color:black;font-weight:bold;border-radius:30px;cursor:pointer;}
+.btn:hover{box-shadow:0 0 25px gold;}
+
+iframe{margin-top:30px;border-radius:15px;border:2px solid gold;}
+footer{background:#000;text-align:center;padding:25px;color:gold;}
+
+@media(max-width:768px){.services{flex-direction:column;align-items:center;}}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Penamunai Cards & Achagam</div>
+    <br>
+    <div class="badge">Since 1952 – Trusted by Generations</div>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- About Us Section -->
+<section id="about">
+    <h2>About Us</h2>
+
+    <div style="
+        max-width:900px;
+        margin:0 auto;
+        background:rgba(255,215,0,0.05);
+        border:2px solid gold;
+        border-radius:20px;
+        padding:40px 30px;
+        box-shadow:0 0 30px gold;
+        text-align:justify;
+        line-height:1.8;
+    ">
+        <p style="font-size:18px;">
+            <span style="background:linear-gradient(90deg,#FFD700,#fff5b7,#FFD700);
+                         -webkit-background-clip:text;
+                         -webkit-text-fill-color:transparent;
+                         font-weight:700;">
+                Penamunai Cards & Achagam
+            </span> 
+            has been a symbol of trust and excellence in Kanchipuram since <strong>1952</strong>.  
+            Founded by the visionary <strong>Freedom Fighter Thiyagi Arunachalam</strong>, our shop blends traditional craftsmanship with modern printing technology.
+        </p>
+
+        <p style="margin-top:20px; font-size:17px;">
+            We specialize in <strong>wedding cards</strong>, <strong>birthday cards</strong>, <strong>housewarming cards</strong>, <strong>bag printing</strong>, and all types of professional printing works.  
+            Our dedication to quality, creativity, and customer satisfaction has made us one of the most trusted printing services in the region.
+        </p>
+
+        <p style="margin-top:25px; text-align:center; font-size:18px; font-weight:600;">
+            <span style="color:gold;">Prop. Shanmugasundaram A</span>
+        </p>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <h2>Our Premium Services</h2>
+    <div class="services">
+        <div class="card"><h3>Wedding Cards</h3><p>Luxury traditional & modern invitations.</p></div>
+        <div class="card"><h3>Birthday Cards</h3><p>Creative & custom theme designs.</p></div>
+        <div class="card"><h3>Housewarming Cards</h3><p>Elegant grihapravesam printing.</p></div>
+        <div class="card"><h3>Bag Printing</h3><p>Custom printed carry bags.</p></div>
+        <div class="card"><h3>All Printing Works</h3><p>Visiting cards, bills, pamphlets & more.</p></div>
+    </div>
+</section>
+
+<!-- Instagram Section -->
+<section id="instagram" style="text-align:center; padding:60px 20px;">
+    <h2>Follow Us on Instagram</h2>
+    <p style="margin-bottom:20px;">See our latest designs and prints</p>
+    <a href="https://www.instagram.com/penamunai_cards_theradi_kanchi" target="_blank">
+        <button class="btn">Visit Our Instagram</button>
+    </a>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        212, Gandhi Road (Opposite Theradi),<br>
+        Kanchipuram – 631 501,<br>
+        Tamil Nadu, India
+    </p>
+    <br>
+    <p><strong>Prop. Shanmugasundaram A</strong></p>
+    <br>
+    <p>📞 <a href="tel:7708876049">7708876049</a></p>
+    <p>💬 <a href="https://wa.me/917708876049" target="_blank">Chat on WhatsApp</a></p>
+
+    <iframe 
+        src="https://www.google.com/maps?q=TmYzBCfM3ZZrGv8L9&output=embed"
+        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+    <br>
+    <a href="https://maps.app.goo.gl/TmYzBCfM3ZZrGv8L9" target="_blank">
+        <button class="btn">Get Directions</button>
+    </a>
+</section>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/917708876049" target="_blank" 
+   style="
+       position:fixed;
+       bottom:20px;
+       right:20px;
+       z-index:1000;
+       background:#25D366;
+       width:60px;
+       height:60px;
+       border-radius:50%;
+       display:flex;
+       justify-content:center;
+       align-items:center;
+       box-shadow:0 0 20px rgba(0,0,0,0.3);
+       text-decoration:none;
+   ">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp" style="width:35px; height:35px;">
+</a>
+
+<footer>
+    © 1952 - 2026 Penamunai Cards & Achagam | All Rights Reserved
+</footer>
+
+</body>
+</html>
